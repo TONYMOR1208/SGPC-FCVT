@@ -1,0 +1,143 @@
+/* Fondo degradado y layout general */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  padding: 2rem 1rem;
+}
+
+/* Tarjeta central */
+.login-card {
+  margin-top: 4rem;
+  background-color: #ffffff;
+  border-radius: 2rem;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  padding: 3rem 2rem;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Título */
+.login-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+  color: #4b5563;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Etiquetas e inputs */
+.input-group {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  outline: none;
+}
+
+/* Contraseña */
+.password-container {
+  display: flex;
+  align-items: center;
+}
+
+.toggle-password {
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 1.3rem;
+}
+
+/* Botón principal */
+.btn {
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 1rem;
+  border: none;
+}
+
+.btn-login {
+  background-color: #1e3a8a;
+  color: white;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.btn-login:hover {
+  background-color: #3b82f6;
+}
+
+/* Mensajes de error */
+.error-msg {
+  color: #dc2626;
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+/* Enlace registro */
+.register-redirect {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.link-register {
+  background: none;
+  border: none;
+  color: #10b981;
+  font-weight: 600;
+  margin-left: 0.25rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-register:hover {
+  color: #059669;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .login-card {
+    padding: 2rem 1.5rem;
+  }
+  .login-title {
+    font-size: 2rem;
+  }
+}

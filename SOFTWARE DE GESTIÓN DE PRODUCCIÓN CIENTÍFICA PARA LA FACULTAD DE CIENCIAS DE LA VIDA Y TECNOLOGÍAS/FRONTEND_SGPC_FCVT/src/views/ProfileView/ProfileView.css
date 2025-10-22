@@ -1,0 +1,82 @@
+.perfil-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  padding: 2rem 1rem;
+}
+
+.perfil-grid {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 900px;
+}
+
+.perfil-sidebar {
+  background-color: #f3f4f6;
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.perfil-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.perfil-seccion {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.perfil-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.rol {
+  font-weight: 600;
+  color: #10b981;
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+}
+
+.btn-logout {
+  margin-top: 1rem;
+  background-color: #ef4444;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background-color: #dc2626;
+}
+
+.perfil-loading, .perfil-error {
+  text-align: center;
+  color: #4b5563;
+  font-weight: 600;
+  margin-top: 4rem;
+}
+
+@media (max-width: 768px) {
+  .perfil-grid {
+    grid-template-columns: 1fr;
+  }
+  .perfil-sidebar {
+    margin-bottom: 2rem;
+  }
+}

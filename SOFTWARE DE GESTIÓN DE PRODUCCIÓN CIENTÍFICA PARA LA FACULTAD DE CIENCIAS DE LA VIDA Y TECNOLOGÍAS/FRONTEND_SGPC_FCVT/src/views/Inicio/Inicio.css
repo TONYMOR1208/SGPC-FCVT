@@ -1,0 +1,91 @@
+* Contenedor principal con fondo degradado */
+.inicio-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  padding: 2rem 1rem;
+}
+
+/* Tarjeta central */
+.inicio-card {
+  margin-top: 4rem;
+  background-color: #ffffff;
+  border-radius: 2rem;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  padding: 3rem 2rem;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Título principal */
+.inicio-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 1.5rem;
+}
+
+/* Texto de bienvenida */
+.inicio-text {
+  font-size: 1.2rem;
+  color: #374151;
+  margin-bottom: 2rem;
+}
+
+/* Contenedor de botones */
+.inicio-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Botones personalizados */
+.btn {
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+  font-size: 1rem;
+}
+
+.btn-login {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.btn-login:hover {
+  background-color: #3b82f6;
+}
+
+.btn-register {
+  background-color: transparent;
+  border-color: #1e3a8a;
+  color: #1e3a8a;
+}
+
+.btn-register:hover {
+  background-color: #e0e7ff;
+}
+
+/* Animación fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .inicio-card {
+    padding: 2rem 1.5rem;
+  }
+  .inicio-title {
+    font-size: 2rem;
+  }
+}
